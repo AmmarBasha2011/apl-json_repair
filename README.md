@@ -1,3 +1,5 @@
+Last updated: 2026-12-10
+
 # مكتبة json_repair للغة APL
 
 مكتبة json_repair للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `json_repair`.
